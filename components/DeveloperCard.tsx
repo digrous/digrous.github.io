@@ -6,7 +6,7 @@ export default function DeveloperCard() {
     role: "Software & ServiceNow Developer",
     experience: "4+ years",
     location: "Brazil",
-    focus: ["Enterprise Automation", "Applied AI", "Integrations"],
+    focus: ["ServiceNow Platform", "Applied AI", "Enterprise Integrations", "General Development"],
     openToRelocation: true,
   };
 
