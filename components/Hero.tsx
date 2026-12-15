@@ -31,7 +31,7 @@ export default function Hero() {
           </div>
 
           {/* Introduction */}
-          <p className="font-mono text-lg text-muted">Hello, world! I'm</p>
+          <p className="font-mono text-lg text-muted">Hello, there! I'm</p>
 
           {/* Name */}
           <h1 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">

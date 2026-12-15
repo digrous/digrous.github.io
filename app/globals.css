@@ -61,7 +61,7 @@ body {
 }
 
 section[id] {
-  scroll-margin-top: 100px;
+  scroll-margin-top: calc(5rem - 1px);
 }
 
 a:focus-visible,

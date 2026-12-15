@@ -1,18 +1,13 @@
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Experience from "@/components/Experience";
 
 export default function Home() {
   return (
     <main>
       <Hero />
       <About />
-
-      <section
-        id="experience"
-        className="flex min-h-screen items-center justify-center"
-      >
-        <h2 className="text-4xl font-bold">Experience</h2>
-      </section>
+      <Experience />
 
       <section
         id="projects"

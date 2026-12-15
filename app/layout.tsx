@@ -16,61 +16,43 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://digrous.github.io"),
 
-  title: {
-    default: "Rodrigo Sacco | Software Developer",
-    template: "%s | Rodrigo Sacco",
-  },
+  title: "Rodrigo Sacco | Software & ServiceNow Developer",
 
   description:
-    "Software and ServiceNow Developer with over 4 years of experience in enterprise solutions, automation, integrations and artificial intelligence.",
-
-  applicationName: "Rodrigo Sacco Portfolio",
+    "Software & ServiceNow Developer with 4+ years of experience in enterprise solutions, automation, integrations and applied AI.",
 
   authors: [
-    {
-      name: "Rodrigo Sacco",
-      url: "https://digrous.github.io",
-    },
+    { name: "Rodrigo Sacco" }
   ],
-
-  creator: "Rodrigo Sacco",
-
-  keywords: [
-    "Rodrigo Sacco",
-    "Digrous",
-    "Software Developer",
-    "Software Engineer",
-    "ServiceNow Developer",
-    "JavaScript",
-    "TypeScript",
-    "Python",
-    "React",
-    "Next.js",
-    "Artificial Intelligence",
-    "Enterprise Automation",
-    "Portfolio",
-  ],
-
-  robots: {
-    index: false,
-    follow: true,
-  },
 
   openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: "https://digrous.github.io",
-    siteName: "Rodrigo Sacco Portfolio",
-    title: "Rodrigo Sacco | Software Developer",
+    title: "Rodrigo Sacco | Software & ServiceNow Developer",
+
     description:
-      "Explore my professional experience, personal projects and passion for software engineering, automation and artificial intelligence.",
+      "Explore my professional experience, projects and technical expertise.",
+
+    url: "https://digrous.github.io",
+    siteName: "Rodrigo Sacco | Portfolio",
+    locale: "en_US",
+    type: "website",
+
+    images: [
+      {
+        url: "/images/opengraph-image.png",
+        alt: "Rodrigo Sacco - Software & ServiceNow Developer",
+      },
+    ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Rodrigo Sacco | Software Developer",
+
+    title: "Rodrigo Sacco | Software & ServiceNow Developer",
+
     description:
-      "Software & ServiceNow Developer | Enterprise Solutions | Applied AI",
+      "Enterprise Solutions, Automation and Applied AI.",
+
+    images: ["/images/opengraph-image.png"],
   },
 };
 
