@@ -9,7 +9,7 @@ export const projects: Project[] = [
     description:
       "A web application designed to help players discover and explore items from FromSoftware games.",
 
-    category: "academic",
+    category: "personal",
     status: "development",
 
     featured: false,

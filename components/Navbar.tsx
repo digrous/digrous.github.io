@@ -9,6 +9,7 @@ const navLinks = [
   { label: "About", href: "/#about" },
   { label: "Experience", href: "/#experience" },
   { label: "Projects", href: "/#projects" },
+  { label: "Tech Stack", href: "#tech-stack" },
 ];
 
 export default function Navbar() {

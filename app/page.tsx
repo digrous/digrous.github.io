@@ -2,6 +2,9 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Experience from "@/components/Experience";
 import Projects from '@/components/Projects';
+import TechStack from "@/components/TechStack";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -10,13 +13,9 @@ export default function Home() {
       <About />
       <Experience />
       <Projects />
-
-      <section
-        id="contact"
-        className="flex min-h-screen items-center justify-center"
-      >
-        <h2 className="text-4xl font-bold">Contact</h2>
-      </section>
+      <TechStack />
+      <Contact />
+      <Footer />
     </main>
   );
 }

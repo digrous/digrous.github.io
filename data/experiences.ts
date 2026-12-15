@@ -254,6 +254,7 @@ export const experiences: Experience[] = [
       "Large Language Models",
       "Prompt Engineering",
       "Git",
+      "Linux",
     ],
   },
 ];
